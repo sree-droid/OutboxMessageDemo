@@ -1,0 +1,6 @@
+@OutboxDemo_HostAddress = http://localhost:5155
+
+GET {{OutboxDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
